@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<title>Neyem Cares</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Neyem Cares, sociólogo y analista de datos. Mapas abiertos sobre nivel socioeconómico y acceso a servicios en Chile, manzana por manzana.">
+<meta property="og:title" content="Neyem Cares">
+<meta property="og:description" content="Sociólogo y analista de datos. Mapas abiertos de Chile, manzana por manzana.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://neyemc.github.io/">
+<meta property="og:image" content="https://neyemc.github.io/img/vista.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#proyectos">Ir a los proyectos</a>
+<div class="portada">
+  <div class="presenta">
+    <nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+    <h1>Neyem Cares</h1>
+    <p class="entrada">Soy sociólogo y analista de datos. Nací en Iquique, vivo en Santiago y hago mapas abiertos para mirar las ciudades de Chile manzana por manzana.</p>
+  </div>
+  <div class="ciudades">
+    <figure class="iquique"><img src="img/iquique.webp" width="1100" height="1495" alt="Manzanas de Iquique y Alto Hospicio, en azul las que tienen más servicios cerca y en naranja las que tienen menos"><figcaption>Iquique y Alto Hospicio</figcaption></figure>
+    <figure class="santiago"><img src="img/santiago.webp" width="1100" height="1340" alt="Manzanas del Gran Santiago, más oscuras donde el índice socioeconómico es más alto"><figcaption>Santiago</figcaption></figure>
+  </div>
+</div>
+
+<main id="proyectos">
+<article class="proyecto" id="socioeconomico">
+  <header>
+    <h2>Dentro de una misma comuna caben varias ciudades</h2>
+    <p>El mapa socioeconómico abierto estima el nivel socioeconómico de más de 110 mil manzanas y entidades rurales en cinco regiones de Chile.</p>
+  </header>
+  <figure class="detalle"><img src="img/santiago-oriente.webp" width="1800" height="1177" loading="lazy" alt="Detalle del sector oriente de Santiago, con manzanas claras y oscuras separadas por una avenida">
+    <figcaption>Entre Peñalolén, Macul y La Florida, algunas avenidas separan manzanas muy distintas. Más oscuro es un índice más alto. Son estimaciones.</figcaption></figure>
+  <div class="historia">
+    <div class="texto">
+      <p>El Censo llega a casi todos los hogares, pero no pregunta cuánto ganan. La encuesta Casen sí lo pregunta, pero visita pocos hogares. Por separado, ninguna alcanza para saber cómo cambia el nivel socioeconómico de una cuadra a otra.</p>
+      <p>Este proyecto une las dos. Un modelo estadístico aprende en Casen cómo se relacionan los grupos socioeconómicos con la educación, el trabajo y la vivienda, y aplica esa relación a cada manzana del Censo 2024.</p>
+      <p>Para saber si funciona, lo comparé con Casen en comunas que el modelo no había visto. En las 27 comunas de la Región Metropolitana con muestra suficiente, se equivoca en promedio 3,5 puntos al estimar los hogares ABC1. En una manzana chica el margen es bastante mayor, y el mapa lo muestra.</p>
+      <p>Hoy cubre Tarapacá, Valparaíso, Biobío, La Araucanía y la Región Metropolitana. La meta es llegar a todo el país.</p>
+      <div class="abrir"><a href="https://neyemc.github.io/mapa-socioeconomico-abierto/">Abrir el mapa</a><a href="https://github.com/NeyemC/mapa-socioeconomico-abierto">Ver código y método</a></div>
+    </div>
+    <figure class="grafico">
+      <h3>El promedio comunal va de 27,5 a 77,5 en la Región Metropolitana</h3>
+      <div class="tira" role="img" aria-label="Índice socioeconómico de las 52 comunas de la Región Metropolitana. La Pintana 28,1; Maipú 43,7; Santiago 55,6; Providencia 77,5."><i style="left:12.5%;background:#e6b9b4"></i><i style="left:16.7%;background:#d18f97"></i><i style="left:17.0%;background:#d18f97"></i><i style="left:19.8%;background:#d18f97"></i><i style="left:20.8%;background:#d18f97"></i><i style="left:21.2%;background:#d18f97"></i><i style="left:21.7%;background:#d18f97"></i><i style="left:21.8%;background:#d18f97"></i><i style="left:22.5%;background:#d18f97"></i><i style="left:22.7%;background:#d18f97"></i><i style="left:23.3%;background:#d18f97"></i><i style="left:23.8%;background:#d18f97"></i><i style="left:24.3%;background:#d18f97"></i><i style="left:24.8%;background:#d18f97"></i><i style="left:26.2%;background:#d18f97"></i><i style="left:27.2%;background:#d18f97"></i><i style="left:27.8%;background:#d18f97"></i><i style="left:28.7%;background:#d18f97"></i><i style="left:29.2%;background:#d18f97"></i><i style="left:29.7%;background:#d18f97"></i><i style="left:30.5%;background:#d18f97"></i><i style="left:31.7%;background:#d18f97"></i><i style="left:32.2%;background:#d18f97"></i><i style="left:32.5%;background:#d18f97"></i><i style="left:32.7%;background:#d18f97"></i><i style="left:33.5%;background:#b3627c"></i><i style="left:33.5%;background:#b3627c"></i><i style="left:34.5%;background:#b3627c"></i><i style="left:35.0%;background:#b3627c"></i><i style="left:35.5%;background:#b3627c"></i><i style="left:35.8%;background:#b3627c"></i><i style="left:36.0%;background:#b3627c"></i><i style="left:36.5%;background:#b3627c"></i><i style="left:37.0%;background:#b3627c"></i><i style="left:38.7%;background:#b3627c"></i><i style="left:40.0%;background:#b3627c"></i><i style="left:40.8%;background:#b3627c"></i><i style="left:42.3%;background:#b3627c"></i><i style="left:45.8%;background:#b3627c"></i><i style="left:46.3%;background:#b3627c"></i><i style="left:50.3%;background:#8a3a60"></i><i style="left:55.0%;background:#8a3a60"></i><i style="left:64.7%;background:#8a3a60"></i><i style="left:75.5%;background:#561c45"></i><i style="left:77.2%;background:#561c45"></i><i style="left:86.3%;background:#561c45"></i><i style="left:90.3%;background:#561c45"></i><i style="left:95.2%;background:#561c45"></i><i class="marca" style="left:13.5%"></i><b style="left:13.5%">La Pintana</b><span style="left:13.5%">28,1</span><i class="marca" style="left:39.5%"></i><b style="left:39.5%">Maipú</b><span style="left:39.5%">43,7</span><i class="marca" style="left:59.3%"></i><b style="left:59.3%">Santiago</b><span style="left:59.3%">55,6</span><i class="marca" style="left:95.8%"></i><b class="fin" style="left:95.8%">Providencia</b><span class="fin" style="left:95.8%">77,5</span></div>
+      <p class="nota">Cada línea es una de las 52 comunas. Índice NSE de 0 a 100, definido por este proyecto; el eje muestra de 20 a 80. Fuentes: INE, Censo 2024; Casen 2024; matriz GSE AIM 2023.</p>
+    </figure>
+  </div>
+</article>
+
+<article class="proyecto" id="acceso">
+  <header>
+    <h2>En Alto Hospicio, 22.360 personas viven lejos de los cuatro servicios básicos</h2>
+    <p>El mapa de acceso a servicios mide cuánto hay que caminar desde cada manzana hasta un consultorio, una plaza, un colegio y un jardín.</p>
+  </header>
+  <figure class="detalle"><img src="img/alto-hospicio.webp" width="1800" height="1050" loading="lazy" alt="Detalle del sur de Alto Hospicio, con manzanas en azul al centro y en café rojizo al borde sur">
+    <figcaption>El sur de Alto Hospicio. En azul oscuro, las manzanas que tienen los cuatro servicios cerca; en café rojizo, las que no tienen ninguno.</figcaption></figure>
+  <div class="historia">
+    <div class="texto">
+      <p>Partí por Iquique, donde nací, y por Alto Hospicio, la comuna vecina, donde viví en mi adolescencia. La pregunta es simple: si sales caminando de tu casa, ¿qué te queda cerca?</p>
+      <p>Las distancias siguen las calles de OpenStreetMap, no una línea recta, y se comparan con los estándares que propuso el Consejo Nacional de Desarrollo Urbano. El cálculo cubre a 327.311 personas, cerca del 96&nbsp;% de ambas comunas.</p>
+      <p>En Iquique, el 53&nbsp;% de las personas vive cerca de los cuatro servicios. En Alto Hospicio, el 36&nbsp;%, y un 16&nbsp;% no tiene ninguno a la distancia recomendada.</p>
+      <p>Vivir cerca no asegura que haya hora en el consultorio ni cupo en el jardín. El mapa muestra solo la distancia. Lo próximo es mirar por edad: niños para jardines y colegios, personas mayores para salud.</p>
+      <div class="abrir"><a href="https://neyemc.github.io/mapa-acceso-servicios/">Abrir el mapa</a><a href="https://github.com/NeyemC/mapa-acceso-servicios">Ver código y método</a></div>
+    </div>
+    <figure class="grafico">
+      <h3>Los jardines son lo que más falta cerca, en ambas comunas</h3>
+      <div class="barras"><div><h4>Jardín o parvularia, a 400 m</h4><div class="fila">Iquique<div><i style="width:42%;background:#1f66b8"></i><b>32&nbsp;%</b></div></div><div class="fila">Alto Hospicio<div><i style="width:78%;background:#e8772e"></i><b>60&nbsp;%</b></div></div></div><div><h4>Plaza o parque, a 400 m</h4><div class="fila">Iquique<div><i style="width:18%;background:#1f66b8"></i><b>14&nbsp;%</b></div></div><div class="fila">Alto Hospicio<div><i style="width:49%;background:#e8772e"></i><b>38&nbsp;%</b></div></div></div><div><h4>Consultorio, a 1.500 m</h4><div class="fila">Iquique<div><i style="width:27%;background:#1f66b8"></i><b>21&nbsp;%</b></div></div><div class="fila">Alto Hospicio<div><i style="width:39%;background:#e8772e"></i><b>30&nbsp;%</b></div></div></div><div><h4>Colegio con básica, a 1.000 m</h4><div class="fila">Iquique<div><i style="width:6%;background:#1f66b8"></i><b>5&nbsp;%</b></div></div><div class="fila">Alto Hospicio<div><i style="width:29%;background:#e8772e"></i><b>22&nbsp;%</b></div></div></div></div>
+      <p class="nota">Porcentaje de la población total que vive más lejos que la distancia indicada, caminando. Los jardines de Junji e Integra son de 2021. Fuentes: INE, Minsal, Mineduc y OpenStreetMap.</p>
+    </figure>
+  </div>
+</article>
+</main>
+
+<section class="yo" id="sobre-mi">
+  <div class="texto">
+    <h2>Sobre mí</h2>
+    <p>Soy iquiqueño, viví mi adolescencia en Alto Hospicio y hoy vivo en Santiago. Estudié Sociología en la Universidad de Chile, donde también hice el Magíster en Ciencias Sociales, mención Sociología de la Modernización.</p>
+    <p>En mi tesis estudié cómo cambia, entre generaciones, la relación entre creer en la meritocracia y justificar la desigualdad en salud y educación. Usé encuestas de 1999, 2009 y 2019.</p>
+    <p>Me apasionan la estadística, las metodologías cuantitativas, la investigación y la ciencia de datos. Me interesa el recorrido completo: diseñar una muestra y un cuestionario, ordenar bases que vienen de distintas partes, modelar y explicar el resultado a quien tiene que usarlo.</p>
+    <p>Trabajo como analista de datos en la consultora In-Data, en estudios para el sector público y privado: experiencia de clientes, opinión pública, satisfacción en aeropuertos y análisis territorial.</p>
+    <p>También he trabajado con métodos cualitativos. Fui asistente en un proyecto Fondecyt sobre trabajadoras domésticas en movilidad circular en el norte de Chile, y entre 2021 y 2024 fui ayudante de teoría sociológica y estadística en la universidad.</p>
+    <p>Los mapas de esta página son proyectos propios. Uso solo datos públicos y dejo el código abierto, para que cualquiera pueda revisarlos, corregirlos o llevarlos a su ciudad.</p>
+  </div>
+  <div>
+    <h3>Trayectoria</h3>
+    <ol>
+      <li><b>Analista de datos, In-Data</b><span>Desde 2024</span></li>
+      <li><b>Asistente de investigación, Fondecyt Regular 1241644</b><span>2024 a 2025</span></li>
+      <li><b>Magíster en Ciencias Sociales, Universidad de Chile</b><span>2024 a 2026</span></li>
+      <li><b>Ayudante, Facultad de Ciencias Sociales, Universidad de Chile</b><span>2021 a 2024</span></li>
+      <li><b>Sociología, Universidad de Chile</b><span>2020 a 2024</span></li>
+    </ol>
+    <h3>Con qué trabajo</h3>
+    <ul>
+      <li><b>R</b><span>Modelos estadísticos y encuestas</span></li>
+      <li><b>Python</b><span>Procesamiento de datos, modelos y mapas</span></li>
+      <li><b>QGIS</b><span>Análisis territorial</span></li>
+      <li><b>Excel</b><span>Bases de datos e informes</span></li>
+      <li><b>SQL</b><span>Consultas básicas</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cine" id="cine">
+  <div>
+    <h2>Cuando no estoy mirando mapas</h2>
+    <p>Me gustan la música y el cine. Anoto lo que veo en Letterboxd, con estrellas y todo: ahí también termino haciendo una base de datos.</p>
+    <p><a href="https://letterboxd.com/neyem/">Mira qué estoy viendo en Letterboxd</a></p>
+  </div>
+  <div>
+    <h3>Mis cuatro favoritas</h3>
+    <ul>
+      <li>The Matrix <span>1999</span></li>
+      <li>Perfect Blue <span>1997</span></li>
+      <li>Interstellar <span>2014</span></li>
+      <li>In the Mood for Love <span>2000</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer id="contacto">
+  <h2>¿Encontraste un error o tienes una idea para otro mapa?</h2>
+  <p>Escríbeme. También puedes dejar un comentario en el repositorio de cada mapa.</p>
+  <ul>
+    <li><span>Correo</span><a href="mailto:neyem.c@gmail.com">neyem.c@gmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/neyem-cares-433397320">Neyem Cares</a></li>
+    <li><span>GitHub</span><a href="https://github.com/NeyemC">NeyemC</a></li>
+  </ul>
+  <p class="chico">Los mapas y esta página los desarrollé con apoyo de inteligencia artificial (Claude) para programar y documentar. Calles: © colaboradores de OpenStreetMap. Mapas bajo licencia CC BY-SA 4.0.</p>
+</footer>
+</body>
+</html>

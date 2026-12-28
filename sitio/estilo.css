@@ -1,0 +1,99 @@
+@font-face{font-family:"Libre Franklin";src:url(letra/libre-franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(letra/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{color-scheme:light;--tinta:#1d1720;--suave:#5f5763;--linea:#d9d3da;--ciruela:#561c45;--vino:#8a3a60;--azul:#123f78;--celeste:#1f66b8;--naranja:#e8772e;
+  --sans:"Libre Franklin",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif;--margen:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:400 1.125rem/1.62 var(--serif);overflow-x:clip}
+h1,h2,h3{font-family:var(--sans);line-height:1.06;letter-spacing:-.022em;text-wrap:balance;margin:0}
+p{margin:0 0 1.1em;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+
+/* Portada: el texto a la izquierda, las dos ciudades a la derecha */
+.portada{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);min-height:min(100svh,860px)}
+.presenta{padding:28px var(--margen) 48px;display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;font:500 .95rem var(--sans)}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(3.1rem,7.2vw,6.4rem);font-weight:800;letter-spacing:-.045em;line-height:.92;margin:auto 0 .38em}
+.entrada{font-size:clamp(1.25rem,1.75vw,1.55rem);line-height:1.42;margin-bottom:auto;max-width:29em}
+.ciudades{display:grid;grid-template-columns:1fr 1fr;min-height:0}
+.ciudades figure{margin:0;position:relative;overflow:hidden}
+.ciudades img{width:100%;height:100%;position:absolute;inset:0}
+.iquique img{object-fit:contain;padding:24px 14px 76px 0}
+.santiago img{object-fit:cover;object-position:62% 40%}
+.ciudades figcaption{position:absolute;left:0;bottom:0;font:600 1rem/1.3 var(--sans);padding:14px 18px 18px 0}
+.santiago figcaption{background:var(--ciruela);color:#fff;padding:14px 20px 18px;right:0}
+
+/* Proyectos */
+.proyecto header{color:#fff;padding:clamp(48px,8vw,104px) var(--margen) clamp(40px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:end}
+#socioeconomico header{background:var(--ciruela)}#acceso header{background:var(--azul)}
+.proyecto h2{font-size:clamp(2.1rem,5vw,4.1rem);font-weight:750}
+.proyecto header p{margin:0;font-size:1.2rem;line-height:1.5}
+.detalle{margin:0}.detalle img{width:100%;height:clamp(240px,46vw,620px);object-fit:cover}
+#acceso .detalle img{object-position:30% 50%}
+.detalle figcaption,.nota{font:400 .9rem/1.5 var(--sans);color:var(--suave)}
+.detalle figcaption{padding:12px var(--margen) 0;max-width:62rem}
+.historia{padding:clamp(36px,5vw,72px) var(--margen) clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,96px);max-width:1320px;margin:0 auto}
+.texto{max-width:36em}
+.grafico{margin:0;font-family:var(--sans)}
+.grafico h3{font-size:1.3rem;font-weight:700;line-height:1.25;letter-spacing:-.01em;margin-bottom:8px}
+.nota{margin:14px 0 0}
+.abrir{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;font-family:var(--sans);font-weight:600;margin-top:28px;font-size:1rem}
+.abrir a:first-child{color:#fff;text-decoration:none;padding:13px 22px}.abrir a:first-child:hover{text-decoration:underline}
+#socioeconomico .abrir a:first-child{background:var(--ciruela)}#acceso .abrir a:first-child{background:var(--azul)}
+.abrir a+a{display:inline-flex;align-items:center;min-height:44px}
+
+.tira{position:relative;height:128px;margin-top:26px}
+.tira i{position:absolute;top:34px;height:56px;width:3px;margin-left:-1.5px}
+.tira .marca{height:66px;top:29px;width:5px;margin-left:-2.5px;background:var(--tinta)!important}
+.tira b,.tira span{position:absolute;font-size:.88rem;line-height:1.2;white-space:nowrap;transform:translateX(-50%)}
+.tira b{top:4px;font-weight:600}.tira span{top:102px;color:var(--suave)}
+.tira .fin{transform:translateX(-86%)}
+
+.barras{display:grid;gap:18px;margin-top:20px}
+.barras h4{margin:0 0 5px;font-size:.98rem;font-weight:600}
+.fila{display:grid;grid-template-columns:6.6em 1fr;align-items:center;gap:10px;font-size:.92rem;line-height:1.5}
+.fila div{display:flex;align-items:center;gap:8px}
+.fila i{height:14px;border-radius:0 3px 3px 0}
+.fila b{font-weight:600}
+
+/* Sobre mí */
+.yo{border-top:1px solid var(--linea);padding:clamp(56px,8vw,112px) var(--margen);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px clamp(40px,7vw,120px);max-width:1320px;margin:0 auto}
+.yo h2{font-size:clamp(2.1rem,4.4vw,3.5rem);font-weight:750;margin-bottom:.7em}
+.yo .texto{font-size:1.2rem}
+.yo h3{font-size:1.15rem;font-weight:700;margin:0 0 14px;letter-spacing:-.01em}
+.yo ol,.yo ul{list-style:none;margin:0 0 44px;padding:0;font:400 1rem/1.45 var(--sans)}
+.yo li{padding:13px 0;border-top:1px solid var(--linea)}
+.yo li b{display:block;font-weight:600}.yo li span{color:var(--suave)}
+.yo ul li{display:grid;grid-template-columns:5em 1fr;gap:12px}.yo ul li b{display:inline}
+
+/* Cine y música */
+.cine{background:#f4dacd;color:var(--ciruela);padding:clamp(48px,7vw,96px) var(--margen);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px clamp(40px,7vw,120px);align-items:start}
+.cine h2{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:750;margin-bottom:.6em}
+.cine p{max-width:30em;font-size:1.2rem}.cine a{font:600 1rem var(--sans);display:inline-flex;align-items:center;min-height:44px}
+.cine h3{font-size:1.15rem;font-weight:700;letter-spacing:-.01em;margin-bottom:10px}
+.cine ul{list-style:none;margin:0;padding:0;font:italic 400 clamp(1.5rem,3vw,2.3rem)/1.2 var(--serif)}
+.cine li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:.42em 0;border-top:1px solid #d18f97}
+.cine li span{font:500 1rem var(--sans)}
+
+footer ul{list-style:none;margin:28px 0 0;padding:0;font:600 1.1rem/1.4 var(--sans);max-width:34em}
+footer li{display:grid;grid-template-columns:5.5em 1fr;align-items:center;min-height:48px;border-top:1px solid #4a4150}
+footer li span{font-weight:400;font-size:1rem;color:#cfc7d1}footer li a{overflow-wrap:anywhere;padding:10px 0}
+footer{background:var(--tinta);color:#fff;padding:clamp(48px,7vw,88px) var(--margen)}
+footer h2{font-size:clamp(1.9rem,4vw,3.2rem);font-weight:750;margin-bottom:.5em;max-width:18em}
+footer p{max-width:36em}footer .chico{font:400 .9rem/1.55 var(--sans);color:#cfc7d1;margin:36px 0 0}
+
+@media(max-width:860px){
+  .portada{grid-template-columns:minmax(0,1fr);min-height:0}
+  .presenta{padding-top:12px;padding-bottom:28px}
+  h1{margin:.5em 0 .35em}.entrada{margin:0}
+  .ciudades{grid-template-columns:.82fr 1fr;height:clamp(330px,96vw,620px)}
+  .iquique img{padding:4px 6px 66px 12px}.iquique figcaption{padding-left:var(--margen)}
+  .proyecto header,.historia,.yo,.cine{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.portada{min-height:0}nav{display:none}}
