@@ -46,7 +46,7 @@ def acceso(caja, ancho, nombre, borde):
     for f in json.loads((ACCESO / "sitio/datos/manzanas.geojson").read_text())["features"]:
         p = f["properties"]
         # tramos 0 a 2: dentro del estándar; 3 a 5: más lejos
-        v = sum(p[k] <= 2 for k in ("st", "zt", "bt", "jt")) if p["p"] else None
+        v = sum(0 <= p[k] <= 2 for k in ("st", "zt", "bt", "jt")) if p["p"] else None
         gente[p["c"], v] = gente.get((p["c"], v), 0) + (p["p"] or 0)
         l.poligono([[merc(*q[:2]) for q in a] for a in anillos(f["geometry"])], "#e2e2e2" if v is None else AZUL[v], borde)
     l.guardar(nombre)
